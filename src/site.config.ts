@@ -4,7 +4,7 @@ const github = 'https://github.com/arpitagarwal1301/youtube-summary';
 export const site = {
   name: 'Know It',
   fullName: 'Know It for YouTube',
-  url: 'https://getknowit.github.io',
+  url: 'https://knowit.shipronin.com',
   /** The extension's public repo: changelog, privacy policy and releases are read from it at build time. */
   repo: 'arpitagarwal1301/youtube-summary',
   author: 'Arpit Agarwal',
@@ -35,7 +35,7 @@ export const site = {
     discussions: `${github}/discussions`,
     license: `${github}/blob/main/LICENSE`,
     sponsor: 'https://github.com/sponsors/arpitagarwal1301',
-    email: 'mailto:arpitvinshu@gmail.com?subject=Know%20It',
+    email: 'mailto:hello@shipronin.com?subject=Know%20It',
     getKey: 'https://aistudio.google.com/apikey',
     billing: 'https://aistudio.google.com/usage',
   },
